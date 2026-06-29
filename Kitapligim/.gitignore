@@ -1,0 +1,20 @@
+﻿## Visual Studio ve .NET Derleme Çıktıları
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Ekran Kartı ve Önbellek Dosyaları
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## Uygulamanın Yerel Veri Tabanı Dosyası (GitHub'a gitmesini engelliyoruz)
+kitaplar.json
+
+## Yayınlama (Publish) Klasörü
+publish/
